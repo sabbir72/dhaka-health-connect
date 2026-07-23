@@ -1,0 +1,6 @@
+{
+  "name": "Dhaka Health Connect",
+  "description": "Smart Health Service Platform for District Healthcare: Medicine Delivery, Pharmacy Stock, Nurse Booking & Emergency Services",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
